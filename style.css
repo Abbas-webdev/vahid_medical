@@ -1,0 +1,294 @@
+:root {
+    --mavi: #6bc2f1
+}
+
+header {
+    background: url('img/headerbg.jpg') 55% 50% /cover;
+}
+
+#btn:hover {
+    background: blue !important;
+    color: white !important;
+}
+
+.text-mavi {
+    color: var(--mavi);
+}
+
+.container1{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.left{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.right{
+    width: 50%;
+}
+
+.main1 {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+}
+
+.right1, .right2{
+    width: 100%;
+}
+
+.right img{
+    width: 100%;
+}
+.left1{
+    width: 100%;
+}
+.left1 img, .left2 img{
+    width: 100%;
+}
+.main1 .right1, .main2 .right2{
+    background-color: #6bc2f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+    h3{
+      font-size: 1.4rem ;
+    }
+
+    h5{
+       font-size: 1.8rem ;
+    }
+    p{
+        width: 60%;
+        font-size: 1.2rem;
+    }
+}
+
+.container3, .container4 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.container4{
+    background-color: #f1f1f1;
+    
+}
+
+.container5{
+    background-color: var(--mavi);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 85px;
+}
+.container6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container6 h2{
+text-transform: uppercase;
+}
+
+.container6 form{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.boxes2{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.boxes2 .img2{
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.boxes2 .img3{
+    width: 100%;
+    margin-top: 30px;
+}
+
+.boxes2 p{
+    width: 100%;
+    color: #fff;
+    font-size: 1em;
+    line-height: 30px;
+}
+
+.boxes1{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box1 .img1{
+    width: 100%;
+}
+
+.box1{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container6 form input{
+   border-radius: 10px;
+   border: 1px solid gray;
+
+}
+
+.container5 h6{
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.container6 form textarea{
+ border-radius: 10px;
+ border: 1px solid gray;
+}
+footer{
+    background-color: #072035;
+    color: #fff;
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer-box{
+    width: 70%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+@media only screen and (min-width: 915px){
+    .container1{
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    text-align: center;
+    width: 100%;
+
+}
+
+.main1, .main2 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.right1, .right2{
+    width: 50%;
+}
+.left1, .left2{
+    width: 50%;
+}
+.left1 img, .left2 img{
+    width: 100%;
+}
+.right img{
+    width: 50%;
+}
+
+.box1{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box1 .img1{
+    width: 90%;
+}
+
+.boxes2{
+    width: 40%;
+}
+
+.boxes2 .img2{
+    width: 15%;
+    margin-bottom: 20px;
+}
+
+.boxes2 .img3{
+    width: 70%;
+    margin-top: 30px;
+}
+
+.boxes2 p{
+    width: 100%;
+}
+
+
+.container6 form input{
+    width: 500px;
+    height: 40px;
+
+}
+
+.container6 form textarea{
+   width: 500px;
+    height: 100px;
+}
+.footer-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    padding:120px  60px;
+    
+}
+
+.footer-container .footer-main{
+    width: 95%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center !important;
+    gap: 40px !important;
+    
+}
+
+.footer-box{
+    width: 33%;
+    h3{
+        margin-bottom: 45px;
+    }
+}
+
+}
